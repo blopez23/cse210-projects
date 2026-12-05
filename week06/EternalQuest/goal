@@ -1,0 +1,7 @@
+3000
+NegativeGoal:eat|stop eating fast food|2000|1
+SimpleGoal:talk|give a talk at church|1000|True
+EternalGoal:read|read scriptures every day|1000|2
+ChecklistGoal:temple|going to temple 3 times|500|500|3|3
+ProgressGoal:Book|Read the Book of Mormon|10|200|pages|1000|200
+NegativeGoal:sleep|sleeping late|3000|1
